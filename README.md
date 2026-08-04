@@ -1,34 +1,22 @@
-Hello everyone! This is me, Syed Muneeb Ahmed. I have created a shopping website using React, with an exciting and user-friendly UI. The application includes sign-in and login functionality, authenticated through Auth0.
+🛍️ Shopping Website
 
-This project is built using React Routing for seamless navigation across different pages and Redux for efficient state management.
-The website offers several exciting features, including:
------------------------------------------------------------
-FEATURE
------------------------------------------------------------
-New Arrivals
+A full-featured e-commerce front-end built with React, featuring Auth0 authentication, Redux state management, and Firebase-backed contact form.
 
-Trending Products
+Features
+Auth0 Authentication — secure sign-in / login flow
+React Router navigation — Home, Shop, Collection, About, Contact
+Redux state management — cart state handled cleanly across the app
+Product filtering by category
+New Arrivals / Trending / Top Selling sections
+Product detail view — click the eye icon for full product info
+Cart management — add, remove, increment/decrement quantity
+Live subtotal & total price calculation
+Firebase-integrated contact form — messages submitted are stored directly in Firebase
+Tech Stack
+<p> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"> <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white"> <img src="https://img.shields.io/badge/Auth0-EB5424?style=flat-square&logo=auth0&logoColor=white"> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"> </p>
+Demo
+<img width="391" height="654" alt="image" src="https://github.com/user-attachments/assets/58decfe2-0fa7-4887-ae63-bbbc3b1ccb90" />
+<img width="1280" height="500" alt="image" src="https://github.com/user-attachments/assets/c46ec60d-98c6-4404-9601-e4c7a51726c5" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/1451cc48-c0e5-4737-ba6c-4e25ac3a67dd" />
+<img width="1280" height="603" alt="image" src="https://github.com/user-attachments/assets/6a4f8371-e0b6-43ad-8bbc-293a1bb572c8" />
 
-Top Selling Items
-
-Navigation links like Home, Shop, Collection, About, and Contact
-
-Auth0 Authentication
-
-Product Filtering based on categories
----------------------------------------------------------------
-ADDITIONAL FREATURE 
-----------------------------------------------------------------
-Additionally, I have integrated a Contact Us page with Firebase, which allows users to send messages through a contact form — these messages are stored directly in Firebase.
-Other features include:
-
-Product Detail View (Clicking the eye icon shows detailed information)
-
-Add to Cart and Remove from Cart functionality
-
-Increment/Decrement the number of selected products
-
-Subtotal and Total Price Calculation based on cart quantity
-
-
-This project showcases my skills in React, routing, Redux, Firebase integration, and user authentication using Auth0.
