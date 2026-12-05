@@ -1,17 +1,29 @@
 🛍️ Shopping Website
 
-A full-featured e-commerce front-end built with React, featuring Auth0 authentication, Redux state management, and Firebase-backed contact form.
+E-Commerce Frontend
+
+A feature-rich e-commerce frontend application developed using React, offering a seamless shopping experience with secure Auth0 authentication, centralized Redux state management, and Firebase-powered contact form integration.
 
 Features
-Auth0 Authentication — secure sign-in / login flow
-React Router navigation — Home, Shop, Collection, About, Contact
-Redux state management — cart state handled cleanly across the app
-Product filtering by category
-New Arrivals / Trending / Top Selling sections
-Product detail view — click the eye icon for full product info
-Cart management — add, remove, increment/decrement quantity
-Live subtotal & total price calculation
-Firebase-integrated contact form — messages submitted are stored directly in Firebase
+
+Auth0 Authentication: Secure user authentication with a streamlined sign-in and login experience.
+
+React Router Navigation: Seamless navigation across Home, Shop, Collection, About, and Contact pages.
+
+Redux State Management: Centralized and efficient management of application state, including shopping cart functionality.
+
+Product Category Filtering: Browse and filter products based on their respective categories.
+
+Featured Product Sections: Dedicated sections showcasing New Arrivals, Trending Products, and Top-Selling Items.
+
+Product Details: Access detailed product information through an interactive product preview.
+
+Shopping Cart Management: Add and remove products, adjust item quantities, and manage cart contents.
+
+Dynamic Price Calculation: Automatically calculate and update subtotals and total prices based on cart contents.
+
+Firebase Contact Form: Integrated Firebase backend to securely store submitted contact messages.
+
 Tech Stack
 <p> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"> <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white"> <img src="https://img.shields.io/badge/Auth0-EB5424?style=flat-square&logo=auth0&logoColor=white"> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"> </p>
 Demo
